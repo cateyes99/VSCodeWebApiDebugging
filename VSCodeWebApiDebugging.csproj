@@ -8,4 +8,12 @@
     <PackageReference Include="Newtonsoft.Json" Version="12.0.3" />
   </ItemGroup>
 
+  <!-- See https://github.com/christophwille/ilspycmd-pdbgen-demo -->
+  <!--<ItemGroup>
+    <DotNetCliToolReference Include="ilspycmd" Version="5.0.0-preview1" />
+  </ItemGroup>-->
+  <!-- <Target Name="GenerateDebugInfo" AfterTargets="AfterBuild">
+    <Exec Command="ilspycmd $(OutputPath)Newtonsoft.dll -genpdb" />
+  </Target> -->
+
 </Project>
