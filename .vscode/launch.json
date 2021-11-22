@@ -42,6 +42,14 @@
             "type": "coreclr",
             "request": "attach",
             "processId": "${command:pickProcess}"
-        }
+        },
+        // {
+            // The C# extension supports limited full .NET framework debugging. It can only debug 64-bit applications with portable PDBs.
+            // https://github.com/OmniSharp/omnisharp-vscode/wiki/Desktop-.NET-Framework
+            // https://stackoverflow.com/questions/47707095/visual-studio-code-for-net-framework
+        //     "name": ".NET Framewrok Attach",
+        //     "type": "clr",
+        //     "request": "attach"
+        // }
     ]
 }
