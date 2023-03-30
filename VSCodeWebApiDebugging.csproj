@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
-    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <TargetFramework>net6.0</TargetFramework>
   </PropertyGroup>
   <!-- NOTE: For VSCode's OmniSharp debugger to be able to load PDB symbol files, please remove the <DebugType> setting or set it to 'portable'.
     Otherwise it'll complain about 'the PDB file is a Windows PDB. These are not supported by the cross-platform .NET Core debugger.' -->
@@ -8,7 +8,7 @@
     <DebugType>portable</DebugType>
   </PropertyGroup> -->
   <ItemGroup>
-    <PackageReference Include="Newtonsoft.Json" Version="12.0.3" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
   </ItemGroup>
   <!-- See https://github.com/christophwille/ilspycmd-pdbgen-demo -->
   <!--<ItemGroup>
